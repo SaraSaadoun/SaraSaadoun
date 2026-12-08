@@ -1,7 +1,7 @@
 <h1 align="center">Hello 👋, I'm Sara Hamza 💫</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=F33083&size=20&center=true&pause=10&duration=2500&vCenter=true&width=600&height=150&multiline=true&lines=AI+Engineer;Computer+Engineering+Graduate;ACPC+Finalist;Ex-STEM;">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=F33083&size=20&center=true&pause=10&duration=2500&vCenter=true&width=600&height=150&multiline=true&lines=AI+Engineer+(2+Years+of+Experience);Computer+Engineering+Graduate;M.Eng.+Student;ACPC+Finalist;Ex-STEM+:);">
 </p>
 
 <h2 align="center">🛠️ Technical Skillset</h2>
